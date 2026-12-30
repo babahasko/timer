@@ -1,0 +1,56 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build directories
+/bin/
+/build/
+
+# Go workspace
+go.work
+go.work.sum
+
+# Go coverage
+coverage.out
+coverage.html
+*.coverprofile
+
+# GoReleaser build artifacts
+/dist/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test and profiling artifacts
+*.prof
+*.pprof
+*.trace
+
+# Local configuration
+config.local.yaml
+config.local.yml
