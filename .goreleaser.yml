@@ -1,0 +1,30 @@
+version: 2
+
+project_name: timer
+
+builds:
+  - id: timer
+    main: .
+    binary: timer
+    env:
+      - CGO_ENABLED=0
+    goos:
+      - windows
+      - linux
+    goarch:
+      - amd64
+
+archives:
+  - formats:
+      - zip
+    format_overrides:
+      - goos: linux
+        formats:
+          - tar.gz
+    name_template: "{{ .ProjectName }}_{{ .Os }}_{{ .Arch }}"
+
+checksum:
+  name_template: checksums.txt
+
+changelog:
+  disable: true
