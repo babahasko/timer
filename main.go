@@ -8,7 +8,7 @@ import (
 	"os/signal"
 	"syscall"
 	"time"
-	"timer/sound"
+	"github.com/babahasko/timer/sound"
 )
 
 // TODO: спроектировать удобную апишку(команды)

@@ -6,7 +6,8 @@ import (
 	"io"
 	"sync"
 	"time"
-	"timer/assets"
+
+	"github.com/babahasko/timer/assets"
 
 	"github.com/gopxl/beep"
 	"github.com/gopxl/beep/mp3"
@@ -25,7 +26,7 @@ func Play() error {
 	}
 	defer streamer.Close()
 
-	initOnce.Do(func () {
+	initOnce.Do(func() {
 		initErr = speaker.Init(
 			format.SampleRate,
 			format.SampleRate.N(time.Second/10),
@@ -34,7 +35,7 @@ func Play() error {
 	if initErr != nil {
 		return fmt.Errorf("initialize speaker error: %w", initErr)
 	}
-	
+
 	done := make(chan struct{})
 
 	speaker.Play(beep.Seq(streamer, beep.Callback(func() {

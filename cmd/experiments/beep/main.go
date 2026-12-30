@@ -10,7 +10,7 @@ import (
 	"github.com/gopxl/beep/mp3"
 	"github.com/gopxl/beep/speaker"
 
-	"timer/assets"
+	"github.com/babahasko/timer/assets"
 )
 
 func main() {

@@ -1,4 +1,4 @@
-module timer
+module github.com/babahasko/timer
 
 go 1.27.1
 
