@@ -31,9 +31,5 @@ timer 1h30m
 
 # Установка проекта
 ```bash
-git clone 
-```
-
-```bash
-make install
+go install github.com/babahasko/timer@latest
 ```
